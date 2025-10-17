@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assessoria Viana e Vianas | Festas e Eventos</title>
+    <!-- Carregamento do Tailwind CSS para estilização rápida e responsiva --><script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        /* Define a fonte Inter como padrão para toda a página - MODO ESCURO */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #111827; /* Fundo preto/cinza escuro */
+            color: #f3f4f6; /* Texto claro */
+        }
+        /* Cor Principal da Marca (Azul Caneta Profundo) */
+        .vianas-primary {
+            background-color: #194380; /* Azul Caneta Profundo */
+        }
+        /* Cor do Texto de Acento (Dourado/Âmbar) */
+        .vianas-gold-text {
+            color: #FBBF24; /* Âmbar / Dourado */
+        }
+        /* Efeito Hover para o Primary Blue */
+        .vianas-hover:hover {
+            background-color: #153468; /* Azul Caneta um pouco mais escuro para hover */
+        }
+        .card-shadow {
+            /* Mantém a sombra, mas ajusta a opacidade se necessário (padrão do Tailwind funciona bem) */
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3), 0 4px 6px -2px rgba(0, 0, 0, 0.2);
+        }
+        /* Estilo para a imagem da logo no cabeçalho */
+        .header-logo {
+            height: 60px; /* Ajuste a altura conforme necessário */
+            width: auto;
+        }
+
+        /* Ajuste para o formulário de contato para cores escuras de fundo */
+        #contato form {
+            background-color: #1f2937; /* Cinza escuro (dark gray-800) para contraste no formulário */
+        }
+        #contato form input, #contato form select, #contato form textarea {
+            color: #1a202c; /* Cor do texto dentro dos inputs */
+            background-color: #ffffff; /* Fundo branco para os inputs */
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Cabeçalho (Header) --><header class="vianas-primary text-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <!-- Logo da Assessoria Viana e Vianas --><a href="#" class="flex-shrink-0">
+                <!-- Mantendo a URL da imagem temporária, mas alterando o alt/fallback text -->
+                <img src="https://i.imgur.com/your-logo-url.png" alt="Logo Assessoria Viana e Vianas" class="header-logo" onerror="this.onerror=null; this.src='https://placehold.co/150x60/194380/FBBF24?text=Viana+e+Vianas';">
+            </a>
+            <nav class="hidden md:flex items-center space-x-4">
+                <a href="#catalogo" class="text-white hover:text-gray-300 px-3 py-2 rounded-md text-sm font-medium transition duration-150">Catálogo</a>
+                <a href="#servicos" class="text-white hover:text-gray-300 px-3 py-2 rounded-md text-sm font-medium transition duration-150">Serviços</a>
+                
+                <!-- Link Instagram (novo) --><a href="https://www.instagram.com/assessoria_vianaevianas?igsh=MTF1bnQ4OXZ0ZmlncQ%3D%3D&utm_source=qr" target="_blank" class="text-white hover:text-amber-400 transition duration-150 p-2 rounded-full" aria-label="Instagram da Assessoria Viana e Vianas">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+                </a>
+                
+                <!-- Número de Contato (WhatsApp) --><a href="https://wa.me/5521959243878" target="_blank" class="bg-white text-blue-900 font-bold py-1 px-3 rounded-full text-sm hover:bg-gray-200 transition duration-150" aria-label="WhatsApp da Assessoria Viana e Vianas">
+                    (21) 95924-3878
+                </a>
+            </nav>
+            <!-- Link de Contato para Mobile --><a href="#contato" class="md:hidden text-white hover:text-gray-300 px-3 py-2 rounded-md text-sm font-medium transition duration-150">Contato</a>
+        </div>
+    </header>
+
+    <!-- Seção de Destaque (Hero) --><section class="bg-gray-900 py-16 sm:py-24 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-5xl font-extrabold text-white leading-tight mb-4">
+                Seu Evento, Nossa Paixão.
+            </h2>
+            <p class="mt-4 text-xl text-gray-300 max-w-3xl mx-auto">
+                Na Assessoria Viana e Vianas, transformamos seus sonhos em realidade, cuidando de cada detalhe com excelência e carinho, para que você apenas celebre.
+            </p>
+            <div class="mt-10">
+                <a href="#catalogo" class="vianas-primary vianas-hover text-white font-semibold py-3 px-8 rounded-xl shadow-lg transition duration-300 transform hover:scale-105">
+                    Explore Nossos Eventos
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Catálogo de Eventos --><section id="catalogo" class="py-16 sm:py-24 bg-gray-800 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h3 class="text-4xl font-extrabold text-white mb-2">Nosso Catálogo de Eventos</h3>
+                <p class="text-lg text-gray-300">Descubra os 10 tipos de eventos que planejamos e executamos com maestria.</p>
+            </div>
+            
+            <div id="event-list" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+                <!-- Os cards de eventos serão injetados aqui pelo JavaScript --></div>
+        </div>
+    </section>
+
+    <!-- Seção de Serviços e Diferenciais --><section id="servicos" class="py-16 sm:py-24 bg-gray-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h3 class="text-4xl font-extrabold text-white mb-2">Por Que Escolher a Viana e Vianas?</h3>
+                <p class="text-lg text-gray-300">Nossa dedicação e expertise garantem a tranquilidade do seu dia.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                <div class="p-6 bg-gray-800 rounded-xl card-shadow transition duration-300 hover:shadow-2xl">
+                    <div class="vianas-gold-text text-5xl mb-4">🎉</div>
+                    <h4 class="text-xl font-bold mb-2 text-white">Planejamento 360º</h4>
+                    <p class="text-gray-300">Cuidamos de fornecedores, cronograma e logística do início ao fim.</p>
+                </div>
+                <div class="p-6 bg-gray-800 rounded-xl card-shadow transition duration-300 hover:shadow-2xl">
+                    <div class="vianas-gold-text text-5xl mb-4">✨</div>
+                    <h4 class="text-xl font-bold mb-2 text-white">Design Personalizado</h4>
+                    <p class="text-gray-300">Criamos uma identidade visual única que reflete a sua história e estilo.</p>
+                </div>
+                <div class="p-6 bg-gray-800 rounded-xl card-shadow transition duration-300 hover:shadow-2xl">
+                    <div class="vianas-gold-text text-5xl mb-4">💖</div>
+                    <h4 class="text-xl font-bold mb-2 text-white">Suporte no Dia</h4>
+                    <p class="text-gray-300">Equipe presente para gerenciar tudo e garantir que nada saia do script.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulário de Contato --><section id="contato" class="py-16 sm:py-24 vianas-primary">
+        <div class="max-w-xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white">
+            <h3 class="text-4xl font-extrabold mb-4">Comece Seu Sonho Hoje</h3>
+            
+            <!-- Contato Direto Adicionado Aqui (WhatsApp e Email) --><p class="text-lg mb-4">
+                Entre em contato direto:
+                <br>
+                <a href="https://wa.me/5521959243878" target="_blank" class="font-bold text-amber-300 hover:text-amber-400 transition duration-300">(21) 95924-3878</a>
+                <span class="mx-2">|</span>
+                <!-- O link para o e-mail usa 'mailto:' para abrir o cliente de e-mail -->
+                <a href="mailto:assessoriavianas@gmail.com" class="font-bold text-amber-300 hover:text-amber-400 transition duration-300">assessoriavianas@gmail.com</a>
+            </p>
+            <p class="text-lg mb-8">
+                Ou preencha o formulário e nossa equipe entrará em contato para um orçamento sem compromisso.
+            </p>
+            
+            <form action="#" class="space-y-4 p-8 rounded-xl shadow-2xl">
+                <div>
+                    <!-- IDs adicionados para captura de dados via JavaScript -->
+                    <input type="text" id="nome-completo" placeholder="Seu Nome Completo" required
+                        class="w-full p-3 border border-gray-300 rounded-lg focus:ring-blue-700 focus:border-blue-700 text-gray-800">
+                </div>
+                <div>
+                    <input type="email" id="email-cliente" placeholder="Seu Melhor E-mail" required
+                        class="w-full p-3 border border-gray-300 rounded-lg focus:ring-blue-700 focus:border-blue-700 text-gray-800">
+                </div>
+                <div>
+                    <select id="tipo-evento" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-blue-700 focus:border-blue-700 text-gray-800">
+                        <option value="">Tipo de Evento de Interesse</option>
+                        <option value="Casamento">Casamento</option>
+                        <option value="Aniversário de 15 Anos">Aniversário de 15 Anos</option>
+                        <option value="Evento Corporativo">Evento Corporativo</option>
+                        <option value="Outros">Outros</option>
+                    </select>
+                </div>
+                <div>
+                    <textarea id="detalhes-evento" placeholder="Fale um pouco sobre o seu evento" rows="4" required
+                        class="w-full p-3 border border-gray-300 rounded-lg focus:ring-blue-700 focus:border-blue-700 text-gray-800"></textarea>
+                </div>
+                <button type="submit" 
+                    class="w-full bg-amber-400 text-gray-900 font-bold py-3 px-4 rounded-lg shadow-md hover:bg-amber-500 transition duration-300">
+                    Solicitar Orçamento
+                </button>
+                <!-- Mensagem atualizada para orientar o envio do e-mail -->
+                <div id="form-message" class="mt-4 text-sm text-center text-green-400 hidden"></div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Rodapé (Footer) --><footer class="bg-gray-800 text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            
+            <!-- Ícones de Mídia Social (WhatsApp e Instagram) (novo) -->
+            <div class="flex justify-center space-x-6 mb-6">
+                <!-- WhatsApp Icon --><a href="https://wa.me/5521959243878" target="_blank" class="text-amber-400 hover:text-amber-300 transition duration-300" aria-label="WhatsApp">
+                    <!-- Icone de mensagem/chat -->
+                    <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-7 h-7"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                </a>
+                <!-- Instagram Icon --><a href="https://www.instagram.com/assessoria_vianaevianas?igsh=MTF1bnQ4OXZ0ZmlncQ%3D%3D&utm_source=qr" target="_blank" class="text-amber-400 hover:text-amber-300 transition duration-300" aria-label="Instagram">
+                    <!-- Icone do Instagram -->
+                    <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-7 h-7"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+                </a>
+            </div>
+
+             <!-- Contato Direto Adicionado no Rodapé (WhatsApp e Email) --><p class="mb-2">
+                Fale Conosco: 
+                <a href="https://wa.me/5521959243878" target="_blank" class="font-semibold text-amber-400 hover:text-amber-300">(21) 95924-3878</a> | 
+                <!-- O link para o e-mail usa 'mailto:' para abrir o cliente de e-mail -->
+                <a href="mailto:assessoriavianas@gmail.com" class="font-semibold text-amber-400 hover:text-amber-300">assessoriavianas@gmail.com</a>
+            </p>
+            <p>&copy; 2025 Assessoria Viana e Vianas. Todos os direitos reservados. | Seu parceiro em celebrações inesquecíveis.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Array de 10 tipos de eventos para o catálogo
+        const eventos = [
+            { id: 1, nome: "Casamento dos Sonhos", icone: "💍", descricao: "Do 'sim' ao último brinde, cuidamos de toda a celebração." },
+            { id: 2, nome: "Aniversário de 15 Anos", icone: "👑", descricao: "A festa da debutante com toda a magia e modernidade." },
+            { id: 3, nome: "Eventos Corporativos", icone: "💼", descricao: "Lançamentos, confraternizações e congressos com profissionalismo." },
+            { id: 4, nome: "Chá de Bebê/Revelação", icone: "👶", descricao: "Celebrações íntimas e cheias de ternura para a chegada do bebê." },
+            { id: 5, nome: "Formaturas", icone: "🎓", descricao: "A celebração do sucesso acadêmico com elegância." },
+            { id: 6, nome: "Bodas e Aniversários", icone: "🥂", descricao: "Comemorações de união e vida com requinte e alegria." },
+            { id: 7, nome: "Festas Temáticas", icone: "🎭", descricao: "Eventos personalizados com temas criativos e decorações únicas." },
+            { id: 8, nome: "Mini Weddings", icone: "🤍", descricao: "Casamentos mais intimistas, mas com o mesmo nível de detalhe." },
+            { id: 9, nome: "Lançamento de Produto", icone: "💡", descricao: "Criação de experiências memoráveis para apresentar sua marca." },
+            { id: 10, nome: "Batizados", icone: "🕊️", descricao: "Cerimônias religiosas e recepções delicadas." }
+        ];
+
+        // Função para renderizar os cards de eventos no catálogo
+        function renderEventos() {
+            const eventList = document.getElementById('event-list');
+            eventList.innerHTML = eventos.map(evento => `
+                <div class="bg-gray-800 p-6 rounded-xl card-shadow transition duration-300 transform hover:scale-[1.03] hover:shadow-2xl border-t-4 border-amber-400">
+                    <div class="text-4xl mb-3">${evento.icone}</div>
+                    <h4 class="text-xl font-bold text-white mb-2">${evento.nome}</h4>
+                    <p class="text-gray-300">${evento.descricao}</p>
+                </div>
+            `).join('');
+        }
+
+        // Função para manipular o envio do formulário, construindo o link mailto
+        window.onload = function() {
+            renderEventos();
+            
+            const form = document.querySelector('form');
+            const formMessage = document.getElementById('form-message');
+
+            form.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // 1. Capturar valores do formulário usando os IDs
+                const nome = document.getElementById('nome-completo').value;
+                const email = document.getElementById('email-cliente').value;
+                const tipoEvento = document.getElementById('tipo-evento').value;
+                const detalhes = document.getElementById('detalhes-evento').value;
+
+                // 2. Construir o corpo do e-mail de forma organizada
+                const tipoDisplay = tipoEvento || 'Não especificado';
+                
+                const corpoEmail = `Olá Assessoria Viana e Vianas,\n\nTenho interesse em solicitar um orçamento para um evento com os seguintes detalhes:\n\n` +
+                                   `Nome Completo: ${nome}\n` +
+                                   `Email de Contato: ${email}\n` +
+                                   `Tipo de Evento: ${tipoDisplay}\n\n` +
+                                   `Detalhes do Evento:\n${detalhes}\n\n` +
+                                   `Aguardo o contato da equipe.`;
+                                   
+                // 3. URL-encode para garantir que caracteres especiais e quebras de linha sejam interpretados
+                const subject = encodeURIComponent(`Solicitação de Orçamento - ${nome}`);
+                const body = encodeURIComponent(corpoEmail);
+                
+                // 4. Construir o link mailto
+                const mailtoLink = `mailto:assessoriavianas@gmail.com?subject=${subject}&body=${body}`;
+
+                // 5. Abrir o cliente de e-mail
+                window.location.href = mailtoLink;
+
+                // 6. Mostrar mensagem de confirmação para o usuário
+                formMessage.textContent = 'O seu cliente de e-mail será aberto agora com as informações preenchidas. Por favor, clique em "Enviar" na janela que se abriu.';
+                formMessage.classList.remove('hidden');
+                formMessage.classList.add('text-green-400', 'font-semibold');
+                
+                // Resetar o formulário após a confirmação para uma nova tentativa
+                setTimeout(() => {
+                    formMessage.classList.add('hidden');
+                    form.reset(); 
+                }, 8000); 
+            });
+        }
+    </script>
+
+</body>
+</html>
